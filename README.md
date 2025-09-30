@@ -1,11 +1,9 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ca93fa&height=120&section=header"/>
 
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ca93fa&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+João+Guilherme;I+study+Ferdinado+Ienny+;happy.in.the simple
-+:%29)](https://git.io/typing-svg) 
-
-
  
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ca93fa&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+João+Guilherme;I+study+Ferdinado+Ienny+;Whatever+is+good+for+your+sou,+do+that.+:%29)](https://git.io/typing-svg) 
+
+
 ### Main skills:
 ![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
 ![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
@@ -35,11 +33,6 @@
 ![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
 ![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
 ![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp;
-
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{MatheusAlvarez}/count.svg" /></p> 
-<br></div>
 
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ca93fa&height=120&section=footer"/>
